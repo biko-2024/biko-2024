@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="406" viewBox="0 0 840 406" role="img" aria-labelledby="t">
+<title id="t">What I build with. Languages: PHP, JavaScript, Python, Java, C++. Frameworks: Laravel, React.js, Next.js, Vue.js, React Native, FastAPI, Node.js, Express, Tailwind CSS. Databases: MySQL, PostgreSQL, MongoDB, SQLite. Cloud and DevOps: AWS (EC2, ECS, EKS, S3, Serverless), Git. A cat is asleep on the last row.</title>
+<rect x="8" y="8" width="830" height="396" rx="14" fill="#161616"/>
+<rect x="2" y="2" width="830" height="396" rx="14" fill="#F7F5EE" stroke="#161616" stroke-width="2"/>
+<text x="40" y="54" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#77736B" letter-spacing="1.8">TOOLBOX</text>
+<text x="40" y="88" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#161616">What I build with</text>
+<g font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="600" fill="#77736B" letter-spacing="1.2">
+<text x="40" y="138">LANGUAGES</text><text x="40" y="196">FRAMEWORKS</text><text x="40" y="278">DATABASES</text><text x="40" y="336">CLOUD &amp; DEVOPS</text>
+</g>
+<g font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="500" fill="#161616" stroke="#161616" stroke-width="1.5">
+<g><rect x="199" y="121" width="50" height="30" rx="8" fill="#FFFFFF"/><text x="211" y="141" stroke="none">PHP</text></g>
+<g><rect x="257" y="121" width="88" height="30" rx="8" fill="#FFFFFF"/><text x="269" y="141" stroke="none">JavaScript</text></g>
+<g><rect x="353" y="121" width="69" height="30" rx="8" fill="#FFFFFF"/><text x="365" y="141" stroke="none">Python</text></g>
+<g><rect x="430" y="121" width="54" height="30" rx="8" fill="#FFFFFF"/><text x="442" y="141" stroke="none">Java</text></g>
+<g><rect x="492" y="121" width="48" height="30" rx="8" fill="#FFFFFF"/><text x="504" y="141" stroke="none">C++</text></g>
+<g><rect x="199" y="179" width="76" height="30" rx="8" fill="#FFFFFF"/><text x="211" y="199" stroke="none">Laravel</text></g>
+<g><rect x="283" y="179" width="80" height="30" rx="8" fill="#FFFFFF"/><text x="295" y="199" stroke="none">React.js</text></g>
+<g><rect x="371" y="179" width="75" height="30" rx="8" fill="#FFFFFF"/><text x="383" y="199" stroke="none">Next.js</text></g>
+<g><rect x="454" y="179" width="67" height="30" rx="8" fill="#FFFFFF"/><text x="466" y="199" stroke="none">Vue.js</text></g>
+<g><rect x="529" y="179" width="107" height="30" rx="8" fill="#FFFFFF"/><text x="541" y="199" stroke="none">React Native</text></g>
+<g><rect x="199" y="217" width="77" height="30" rx="8" fill="#FFFFFF"/><text x="211" y="237" stroke="none">FastAPI</text></g>
+<g><rect x="284" y="217" width="77" height="30" rx="8" fill="#FFFFFF"/><text x="296" y="237" stroke="none">Node.js</text></g>
+<g><rect x="369" y="217" width="74" height="30" rx="8" fill="#FFFFFF"/><text x="381" y="237" stroke="none">Express</text></g>
+<g><rect x="451" y="217" width="103" height="30" rx="8" fill="#FFFFFF"/><text x="463" y="237" stroke="none">Tailwind CSS</text></g>
+<g><rect x="199" y="261" width="71" height="30" rx="8" fill="#FFFFFF"/><text x="211" y="281" stroke="none">MySQL</text></g>
+<g><rect x="278" y="261" width="91" height="30" rx="8" fill="#FFFFFF"/><text x="290" y="281" stroke="none">PostgreSQL</text></g>
+<g><rect x="377" y="261" width="84" height="30" rx="8" fill="#FFFFFF"/><text x="389" y="281" stroke="none">MongoDB</text></g>
+<g><rect x="469" y="261" width="68" height="30" rx="8" fill="#FFFFFF"/><text x="481" y="281" stroke="none">SQLite</text></g>
+<g><rect x="199" y="319" width="286" height="30" rx="8" fill="#FFFFFF"/><text x="211" y="339" stroke="none">AWS (EC2, ECS, EKS, S3, Serverless)</text></g>
+<g><rect x="493" y="319" width="50" height="30" rx="8" fill="#FFFFFF"/><text x="505" y="339" stroke="none">Git</text></g>
+</g>
+<g font-family="monospace" font-size="13" fill="#77736B"><text x="700" y="347"> /\_/&#92;</text><text x="700" y="363">( -.- )</text><text x="700" y="379">(&quot;)_( &quot;)</text></g>
+</svg>
