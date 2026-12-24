@@ -40,18 +40,19 @@ FONT_URLS = {
 # Tokens from portfolio-canvas design/DIRECTION.md and content/themes.ts.
 THEMES = {
     "light": dict(
-        paper="#F5F3EE", glow="rgba(255,254,250,0.8)", grid="rgba(17,17,17,0.07)",
-        surface="#FFFEFA", sunken="#F5F3EE", bar="#FDF3C4",
-        ink="#111111", muted="#625F58", subtle="#625F58",
-        accent="#FACC15", accent_ink="#111111", border="#111111",
-        band="#E7E3D8", signal="#FF6B35", page="#FFFFFF",
+        paper="#F7F5EE", glow="rgba(255,255,255,0.8)", grid="rgba(22,22,22,0.07)",
+        surface="#FFFFFF", sunken="#F4F2EA", bar="#FDF7C4",
+        ink="#161616", muted="rgba(22,22,22,0.62)", subtle="rgba(22,22,22,0.45)",
+        accent="#FACC00", accent_ink="#161616", border="#161616",
+        # The site's recessed band: 9% ink mixed into the paper.
+        band="#E3E1DB", signal="#E4572E", page="#FFFFFF",
     ),
     "dark": dict(
-        paper="#171715", glow="rgba(245,243,238,0.05)", grid="rgba(245,243,238,0.07)",
-        surface="#22221F", sunken="#171715", bar="#2B2A26",
-        ink="#F5F3EE", muted="#C1BDB3", subtle="#A7A39A",
-        accent="#FACC15", accent_ink="#111111", border="#F5F3EE",
-        band="#2B2A26", signal="#FACC15", page="#0D1117",
+        paper="#1A1B26", glow="rgba(192,202,245,0.05)", grid="rgba(192,202,245,0.07)",
+        surface="#16161E", sunken="#1F2335", bar="#24283B",
+        ink="#C0CAF5", muted="#A9B1D6", subtle="#949EC8",
+        accent="#E0AF68", accent_ink="#1A1B26", border="#C0CAF5",
+        band="#292B39", signal="#E0AF68", page="#0D1117",
     ),
 }
 

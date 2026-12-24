@@ -6,6 +6,6 @@
 
 @media (prefers-reduced-motion: reduce){*{animation:none!important}.fin{opacity:1!important}}
 </style>
-<rect x="6" y="8" width="90.7" height="44" rx="22" fill="#111111"/><rect x="2" y="4" width="90.7" height="44" rx="22" fill="#FFFEFA" stroke="#111111" stroke-width="2"/>
-<text x="22.00" y="31.00" font-family="G" font-weight="500" font-size="15" fill="#111111" xml:space="preserve" >Email ↗</text>
+<rect x="6" y="8" width="90.7" height="44" rx="22" fill="#161616"/><rect x="2" y="4" width="90.7" height="44" rx="22" fill="#FFFFFF" stroke="#161616" stroke-width="2"/>
+<text x="22.00" y="31.00" font-family="G" font-weight="500" font-size="15" fill="#161616" xml:space="preserve" >Email ↗</text>
 </svg>
