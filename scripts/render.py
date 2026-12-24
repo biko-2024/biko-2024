@@ -454,7 +454,7 @@ def cbtp(theme):
         "cooperative stores",
         ["Scalable backend modules for product, order, and payment management built",
          "for community cooperative stores."],
-        ["PHP", "Laravel", "MySQL"],
+        ["PHP", "Laravel", "TiDB Cloud", "React", "Vite", "Telegram Bot API"],
     )
 
 
