@@ -6,7 +6,7 @@
 @keyframes ping{from{transform:scale(1);opacity:.7}to{transform:scale(2.4);opacity:0}}
 @media (prefers-reduced-motion: reduce){*{animation:none!important}.fin{opacity:1!important}}
 </style>
-<rect x="6" y="8" width="182.3" height="44" rx="22" fill="#C0CAF5"/><rect x="2" y="4" width="182.3" height="44" rx="22" fill="#16161E" stroke="#C0CAF5" stroke-width="2"/>
-<circle cx="27" cy="26.0" r="5" fill="#E0AF68" style="transform-box:fill-box;transform-origin:center;animation:ping 2.4s ease-out infinite"/><circle cx="27" cy="26.0" r="5" fill="#E0AF68" stroke="#C0CAF5" stroke-width="1.5"/>
-<text x="42.00" y="31.00" font-family="G" font-weight="500" font-size="15" fill="#C0CAF5" xml:space="preserve" >770 profile views</text>
+<rect x="6" y="8" width="182.3" height="44" rx="22" fill="#F5F3EE"/><rect x="2" y="4" width="182.3" height="44" rx="22" fill="#22221F" stroke="#F5F3EE" stroke-width="2"/>
+<circle cx="27" cy="26.0" r="5" fill="#FACC15" style="transform-box:fill-box;transform-origin:center;animation:ping 2.4s ease-out infinite"/><circle cx="27" cy="26.0" r="5" fill="#FACC15" stroke="#F5F3EE" stroke-width="1.5"/>
+<text x="42.00" y="31.00" font-family="G" font-weight="500" font-size="15" fill="#F5F3EE" xml:space="preserve" >770 profile views</text>
 </svg>

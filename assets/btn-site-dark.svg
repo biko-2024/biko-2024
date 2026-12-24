@@ -7,7 +7,7 @@
 @keyframes go{0%,70%,100%{transform:translateX(0)}82%{transform:translateX(3px)}}
 @media (prefers-reduced-motion: reduce){*{animation:none!important}.fin{opacity:1!important}}
 </style>
-<rect x="6" y="8" width="131.7" height="44" rx="22" fill="#C0CAF5"/><rect x="2" y="4" width="131.7" height="44" rx="22" fill="#16161E" stroke="#C0CAF5" stroke-width="2"/>
-<text x="22.00" y="31.00" font-family="G" font-weight="500" font-size="15" fill="#C0CAF5" xml:space="preserve" >Portfolio</text>
-<circle cx="112.7" cy="26.0" r="15" fill="#E0AF68" stroke="#C0CAF5" stroke-width="1.5"/><g style="animation:go 2.4s ease-in-out infinite"><text x="112.66" y="31.50" font-family="G" font-weight="700" font-size="16" fill="#1A1B26" xml:space="preserve" text-anchor="middle" >→</text></g>
+<rect x="6" y="8" width="131.7" height="44" rx="22" fill="#F5F3EE"/><rect x="2" y="4" width="131.7" height="44" rx="22" fill="#22221F" stroke="#F5F3EE" stroke-width="2"/>
+<text x="22.00" y="31.00" font-family="G" font-weight="500" font-size="15" fill="#F5F3EE" xml:space="preserve" >Portfolio</text>
+<circle cx="112.7" cy="26.0" r="15" fill="#FACC15" stroke="#F5F3EE" stroke-width="1.5"/><g style="animation:go 2.4s ease-in-out infinite"><text x="112.66" y="31.50" font-family="G" font-weight="700" font-size="16" fill="#111111" xml:space="preserve" text-anchor="middle" >→</text></g>
 </svg>
