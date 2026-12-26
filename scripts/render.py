@@ -400,9 +400,9 @@ def update_views():
 # ------------------------------------------------------------------- work
 
 def work_head(theme):
-    c = Svg(840, 96, theme, "Selected work: three projects worth opening", still=1)
+    c = Svg(840, 96, theme, "Selected work: four projects worth opening", still=1)
     c.add(c.text(4, 30, "SELECTED WORK", size=11, weight=500, fill="muted", spacing=0.16))
-    c.add(c.text(4, 70, "Three things worth opening", size=30, weight=700, spacing=-0.015))
+    c.add(c.text(4, 70, "Four things worth opening", size=30, weight=700, spacing=-0.015))
     c.add(f'<line x1="4" y1="94" x2="836" y2="94" stroke="{c.t["border"]}" stroke-width="2"/>')
     return c.render()
 
@@ -457,6 +457,17 @@ def cbtp(theme):
         ["PHP", "Laravel", "TiDB Cloud", "React", "Vite", "Telegram Bot API"],
     )
 
+
+
+def quizbot(theme):
+    return project(
+        theme, "04", "Community Quiz & Content Bot (Telegram)",
+        "Python 3 bot deployed on Render featuring automated bulk quiz parsing, interactive Afaan "
+        "Oromo quizzes, and continuous uptime monitoring. Private repository",
+        ["Python 3 bot deployed on Render featuring automated bulk quiz parsing,",
+         "interactive Afaan Oromo quizzes, and continuous uptime monitoring."],
+        ["Python 3", "Telegram Bot API", "Render", "Private repo"],
+    )
 
 
 # ------------------------------------------------------------------ stack
@@ -537,7 +548,7 @@ def footer(theme):
 
 PIECES = {
     "hero": hero, "work-head": work_head, "work-ataipa": ataipa, "work-osta": osta,
-    "work-cbtp": cbtp, "stack": stack, "footer": footer,
+    "work-cbtp": cbtp, "work-quizbot": quizbot, "stack": stack, "footer": footer,
 }
 
 
