@@ -2,12 +2,12 @@
 
 <a href="https://biko-2024.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-site-dark.svg" /><img alt="Portfolio" src="assets/btn-site-light.svg" width="145" /></picture></a>
 <a href="https://github.com/biko-2024/biko-2024/blob/main/BikilaBelayCV.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-resume-dark.svg" /><img alt="Résumé PDF" src="assets/btn-resume-light.svg" width="154" /></picture></a>
-<a href="https://github.com/biko-2024"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-github-dark.svg" /><img alt="GitHub" src="assets/btn-github-light.svg" width="127" /></picture></a>
+<a href="https://t.me/bikila2022"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-telegram-dark.svg" /><img alt="Telegram" src="assets/btn-telegram-light.svg" width="139" /></picture></a>
 <a href="https://www.linkedin.com/in/bikila-belay-1132a0456"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg" /><img alt="LinkedIn" src="assets/btn-linkedin-light.svg" width="134" /></picture></a>
 <a href="mailto:bikilab04@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg" /><img alt="Email" src="assets/btn-email-light.svg" width="104" /></picture></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-views-dark.svg" /><img alt="Profile views" src="assets/btn-views-light.svg" /></picture><img src="https://komarev.com/ghpvc/?username=biko-2024" width="0" height="0" alt="" />
 
-Open to full-stack &amp; cybersecurity roles · Addis Ababa, Ethiopia · Shipping offline-first apps, real-time anomaly-detection dashboards, and Telegram bots · <a href="https://t.me/bikila2022">Telegram ↗</a>
+Open to full-stack &amp; cybersecurity roles · Addis Ababa, Ethiopia · Shipping offline-first apps, real-time anomaly-detection dashboards, and Telegram bots.
 
 <br>
 
