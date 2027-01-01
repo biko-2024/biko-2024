@@ -400,9 +400,9 @@ def update_views():
 # ------------------------------------------------------------------- work
 
 def work_head(theme):
-    c = Svg(840, 96, theme, "Selected work: four projects worth opening", still=1)
+    c = Svg(840, 96, theme, "Selected work: six projects worth opening", still=1)
     c.add(c.text(4, 30, "SELECTED WORK", size=11, weight=500, fill="muted", spacing=0.16))
-    c.add(c.text(4, 70, "Four things worth opening", size=30, weight=700, spacing=-0.015))
+    c.add(c.text(4, 70, "Six things worth opening", size=30, weight=700, spacing=-0.015))
     c.add(f'<line x1="4" y1="94" x2="836" y2="94" stroke="{c.t["border"]}" stroke-width="2"/>')
     return c.render()
 
@@ -459,9 +459,31 @@ def cbtp(theme):
 
 
 
+def aaesaa(theme):
+    return project(
+        theme, "04", "AAESAA Smart Pole Grid Guard",
+        "Real-time monitoring across 12 smart poles & 4 Addis Ababa corridors (3s refresh). "
+        "Hybrid Welford Z-score anomaly detector (F1 = 1.0000 on benchmark) with SQLite logging.",
+        ["Real-time monitoring across 12 smart poles & 4 Addis Ababa corridors (3s refresh).",
+         "Hybrid Welford Z-score anomaly detector (F1 = 1.0000 on benchmark) with SQLite logging."],
+        ["Python", "Dash", "SQLite", "Anomaly Detection", "Energy / Smart Grid"],
+    )
+
+
+def zebegna(theme):
+    return project(
+        theme, "05", "Zebegna IDS — Network Intrusion Detection",
+        "Live packet capture & port-scan detection on Windows (Npcap) with real-time "
+        "trilingual threat dashboard (English, Amharic, Afaan Oromo) on Render.",
+        ["Live packet capture & port-scan detection on Windows (Npcap) with real-time",
+         "trilingual threat dashboard (English, Amharic, Afaan Oromo) on Render."],
+        ["Python", "Scapy", "Npcap", "Dash", "Plotly", "Gunicorn", "Render"],
+    )
+
+
 def quizbot(theme):
     return project(
-        theme, "04", "Community Quiz & Content Bot (Telegram)",
+        theme, "06", "Community Quiz & Content Bot (Telegram)",
         "Python 3 bot deployed on Render featuring automated bulk quiz parsing, interactive Afaan "
         "Oromo quizzes, and continuous uptime monitoring. Private repository",
         ["Python 3 bot deployed on Render featuring automated bulk quiz parsing,",
@@ -473,11 +495,13 @@ def quizbot(theme):
 # ------------------------------------------------------------------ stack
 
 STACK = [
-    ("Languages", ["PHP", "JavaScript", "Python", "Java", "C++"]),
-    ("Frameworks", ["Laravel", "React.js", "Next.js", "Vue.js", "React Native", "FastAPI", "Node.js", "Express",
-                    "Tailwind CSS", "Vite", "Telegram Bot API"]),
-    ("Databases", ["MySQL", "PostgreSQL", "MongoDB", "SQLite", "TiDB Cloud"]),
-    ("Cloud & DevOps", ["AWS (EC2, ECS, EKS, S3, Serverless)", "Render", "Git"]),
+    ("Languages", ["Python", "PHP", "JavaScript", "TypeScript", "Java", "C++", "SQL"]),
+    ("Frontend & Mobile", ["React.js", "Next.js", "Vue.js", "React Native", "Vite", "Tailwind CSS", "Inertia.js"]),
+    ("Backend & APIs", ["FastAPI", "Laravel", "Node.js", "Express.js", "Dash", "Plotly", "REST APIs",
+                        "Telegram Bot API"]),
+    ("Security & Telemetry", ["Scapy", "Npcap", "Anomaly Detection", "Welford Z-score", "Incident Correlation"]),
+    ("Databases & Cloud", ["SQLite", "TiDB Cloud", "MySQL", "PostgreSQL", "MongoDB", "Render", "Vercel",
+                           "AWS (EC2, ECS, EKS, S3, Serverless)", "Git", "GitHub"]),
 ]
 
 # Felix Lee's sleeping cat, a classic of the form.
@@ -548,7 +572,8 @@ def footer(theme):
 
 PIECES = {
     "hero": hero, "work-head": work_head, "work-ataipa": ataipa, "work-osta": osta,
-    "work-cbtp": cbtp, "work-quizbot": quizbot, "stack": stack, "footer": footer,
+    "work-cbtp": cbtp, "work-aaesaa": aaesaa, "work-zebegna": zebegna,
+    "work-quizbot": quizbot, "stack": stack, "footer": footer,
 }
 
 

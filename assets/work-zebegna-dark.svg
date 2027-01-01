@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="154" viewBox="0 0 840 154" role="img" aria-labelledby="t">
+<title id="t">05 Zebegna IDS — Real-Time Network Intrusion Detection System. Captures live packet traffic on Windows (Npcap) to detect port scans and statistical anomalies with an interactive trilingual threat dashboard (English, Amharic, Afaan Oromo) hosted on Render. Technologies: Python, Scapy, Npcap, Dash, Plotly, Gunicorn, Render.</title>
+<text x="4" y="76" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" fill="none" stroke="#C0CAF5" stroke-width="1.3">05</text>
+<text x="104" y="48" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#C0CAF5">Zebegna IDS — Network Intrusion Detection</text>
+<text x="104" y="76" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#A9B1D6">Live packet capture &amp; port-scan detection on Windows (Npcap) with real-time</text>
+<text x="104" y="98" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#A9B1D6">trilingual threat dashboard (English, Amharic, Afaan Oromo) on Render.</text>
+<text x="104" y="130" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="600" letter-spacing="0.8" fill="#949EC8">Python  ·  Scapy  ·  Npcap  ·  Dash  ·  Plotly  ·  Gunicorn  ·  Render</text>
+<text x="832" y="48" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#C0CAF5">↗</text>
+<line x1="4" y1="152.5" x2="836" y2="152.5" stroke="#949EC8" stroke-width="1"/>
+</svg>

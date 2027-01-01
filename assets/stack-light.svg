@@ -1,37 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="406" viewBox="0 0 840 406" role="img" aria-labelledby="t">
-<title id="t">What I build with. Languages: PHP, JavaScript, Python, Java, C++. Frameworks: Laravel, React.js, Next.js, Vue.js, React Native, FastAPI, Node.js, Express, Tailwind CSS, Vite, Telegram Bot API. Databases: MySQL, PostgreSQL, MongoDB, SQLite, TiDB Cloud. Cloud and DevOps: AWS (EC2, ECS, EKS, S3, Serverless), Render, Git. A cat is asleep on the last row.</title>
-<rect x="8" y="8" width="830" height="396" rx="14" fill="#161616"/>
-<rect x="2" y="2" width="830" height="396" rx="14" fill="#F7F5EE" stroke="#161616" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="444" viewBox="0 0 840 444" role="img" aria-labelledby="t">
+<title id="t">What I build with. Languages: Python, PHP, JavaScript, TypeScript, Java, C++, SQL. Frontend and Mobile: React.js, Next.js, Vue.js, React Native, Vite, Tailwind CSS, Inertia.js. Backend and APIs: FastAPI, Laravel, Node.js, Express.js, Dash, Plotly, REST APIs, Telegram Bot API. Security and Telemetry: Scapy, Npcap, Anomaly Detection, Welford Z-score, Incident Correlation. Databases and Cloud: SQLite, TiDB Cloud, MySQL, PostgreSQL, MongoDB, Render, Vercel, AWS (EC2, ECS, EKS, S3, Serverless), Git, GitHub. A cat is asleep on the last row.</title>
+<rect x="8" y="8" width="830" height="434" rx="14" fill="#161616"/>
+<rect x="2" y="2" width="830" height="434" rx="14" fill="#F7F5EE" stroke="#161616" stroke-width="2"/>
 <text x="40" y="54" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#77736B" letter-spacing="1.8">TOOLBOX</text>
 <text x="40" y="88" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#161616">What I build with</text>
 <g font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="600" fill="#77736B" letter-spacing="1.2">
-<text x="40" y="138">LANGUAGES</text><text x="40" y="196">FRAMEWORKS</text><text x="40" y="278">DATABASES</text><text x="40" y="336">CLOUD &amp; DEVOPS</text>
+<text x="40" y="138">LANGUAGES</text>
+<text x="40" y="182">FRONTEND &amp; MOBILE</text>
+<text x="40" y="226">BACKEND &amp; APIS</text>
+<text x="40" y="308">SECURITY &amp; TELEMETRY</text>
+<text x="40" y="352">DATABASES &amp; CLOUD</text>
 </g>
 <g font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="500" fill="#161616" stroke="#161616" stroke-width="1.5">
-<g><rect x="199" y="121" width="50" height="30" rx="8" fill="#FFFFFF"/><text x="211" y="141" stroke="none">PHP</text></g>
-<g><rect x="257" y="121" width="88" height="30" rx="8" fill="#FFFFFF"/><text x="269" y="141" stroke="none">JavaScript</text></g>
-<g><rect x="353" y="121" width="69" height="30" rx="8" fill="#FFFFFF"/><text x="365" y="141" stroke="none">Python</text></g>
-<g><rect x="430" y="121" width="54" height="30" rx="8" fill="#FFFFFF"/><text x="442" y="141" stroke="none">Java</text></g>
-<g><rect x="492" y="121" width="48" height="30" rx="8" fill="#FFFFFF"/><text x="504" y="141" stroke="none">C++</text></g>
-<g><rect x="199" y="179" width="76" height="30" rx="8" fill="#FFFFFF"/><text x="211" y="199" stroke="none">Laravel</text></g>
-<g><rect x="283" y="179" width="80" height="30" rx="8" fill="#FFFFFF"/><text x="295" y="199" stroke="none">React.js</text></g>
-<g><rect x="371" y="179" width="75" height="30" rx="8" fill="#FFFFFF"/><text x="383" y="199" stroke="none">Next.js</text></g>
-<g><rect x="454" y="179" width="67" height="30" rx="8" fill="#FFFFFF"/><text x="466" y="199" stroke="none">Vue.js</text></g>
-<g><rect x="529" y="179" width="107" height="30" rx="8" fill="#FFFFFF"/><text x="541" y="199" stroke="none">React Native</text></g>
-<g><rect x="644" y="179" width="77" height="30" rx="8" fill="#FFFFFF"/><text x="656" y="199" stroke="none">FastAPI</text></g>
-<g><rect x="199" y="217" width="77" height="30" rx="8" fill="#FFFFFF"/><text x="211" y="237" stroke="none">Node.js</text></g>
-<g><rect x="284" y="217" width="74" height="30" rx="8" fill="#FFFFFF"/><text x="296" y="237" stroke="none">Express</text></g>
-<g><rect x="366" y="217" width="103" height="30" rx="8" fill="#FFFFFF"/><text x="378" y="237" stroke="none">Tailwind CSS</text></g>
-<g><rect x="477" y="217" width="50" height="30" rx="8" fill="#FFFFFF"/><text x="489" y="237" stroke="none">Vite</text></g>
-<g><rect x="535" y="217" width="128" height="30" rx="8" fill="#FFFFFF"/><text x="547" y="237" stroke="none">Telegram Bot API</text></g>
-<g><rect x="199" y="261" width="71" height="30" rx="8" fill="#FFFFFF"/><text x="211" y="281" stroke="none">MySQL</text></g>
-<g><rect x="278" y="261" width="91" height="30" rx="8" fill="#FFFFFF"/><text x="290" y="281" stroke="none">PostgreSQL</text></g>
-<g><rect x="377" y="261" width="84" height="30" rx="8" fill="#FFFFFF"/><text x="389" y="281" stroke="none">MongoDB</text></g>
-<g><rect x="469" y="261" width="68" height="30" rx="8" fill="#FFFFFF"/><text x="481" y="281" stroke="none">SQLite</text></g>
-<g><rect x="545" y="261" width="90" height="30" rx="8" fill="#FFFFFF"/><text x="557" y="281" stroke="none">TiDB Cloud</text></g>
-<g><rect x="199" y="319" width="286" height="30" rx="8" fill="#FFFFFF"/><text x="211" y="339" stroke="none">AWS (EC2, ECS, EKS, S3, Serverless)</text></g>
-<g><rect x="493" y="319" width="70" height="30" rx="8" fill="#FFFFFF"/><text x="505" y="339" stroke="none">Render</text></g>
-<g><rect x="571" y="319" width="50" height="30" rx="8" fill="#FFFFFF"/><text x="583" y="339" stroke="none">Git</text></g>
+<g><rect x="212" y="121" width="66" height="30" rx="8" fill="#FFFFFF"/><text x="224" y="141" stroke="none">Python</text></g>
+<g><rect x="286" y="121" width="50" height="30" rx="8" fill="#FFFFFF"/><text x="298" y="141" stroke="none">PHP</text></g>
+<g><rect x="344" y="121" width="84" height="30" rx="8" fill="#FFFFFF"/><text x="356" y="141" stroke="none">JavaScript</text></g>
+<g><rect x="436" y="121" width="86" height="30" rx="8" fill="#FFFFFF"/><text x="448" y="141" stroke="none">TypeScript</text></g>
+<g><rect x="530" y="121" width="52" height="30" rx="8" fill="#FFFFFF"/><text x="542" y="141" stroke="none">Java</text></g>
+<g><rect x="590" y="121" width="48" height="30" rx="8" fill="#FFFFFF"/><text x="602" y="141" stroke="none">C++</text></g>
+<g><rect x="646" y="121" width="50" height="30" rx="8" fill="#FFFFFF"/><text x="658" y="141" stroke="none">SQL</text></g>
+<g><rect x="212" y="165" width="74" height="30" rx="8" fill="#FFFFFF"/><text x="224" y="185" stroke="none">React.js</text></g>
+<g><rect x="294" y="165" width="69" height="30" rx="8" fill="#FFFFFF"/><text x="306" y="185" stroke="none">Next.js</text></g>
+<g><rect x="371" y="165" width="64" height="30" rx="8" fill="#FFFFFF"/><text x="383" y="185" stroke="none">Vue.js</text></g>
+<g><rect x="443" y="165" width="98" height="30" rx="8" fill="#FFFFFF"/><text x="455" y="185" stroke="none">React Native</text></g>
+<g><rect x="549" y="165" width="48" height="30" rx="8" fill="#FFFFFF"/><text x="561" y="185" stroke="none">Vite</text></g>
+<g><rect x="605" y="165" width="98" height="30" rx="8" fill="#FFFFFF"/><text x="617" y="185" stroke="none">Tailwind CSS</text></g>
+<g><rect x="711" y="165" width="76" height="30" rx="8" fill="#FFFFFF"/><text x="723" y="185" stroke="none">Inertia.js</text></g>
+<g><rect x="212" y="209" width="68" height="30" rx="8" fill="#FFFFFF"/><text x="224" y="229" stroke="none">FastAPI</text></g>
+<g><rect x="288" y="209" width="68" height="30" rx="8" fill="#FFFFFF"/><text x="300" y="229" stroke="none">Laravel</text></g>
+<g><rect x="364" y="209" width="70" height="30" rx="8" fill="#FFFFFF"/><text x="376" y="229" stroke="none">Node.js</text></g>
+<g><rect x="442" y="209" width="84" height="30" rx="8" fill="#FFFFFF"/><text x="454" y="229" stroke="none">Express.js</text></g>
+<g><rect x="534" y="209" width="54" height="30" rx="8" fill="#FFFFFF"/><text x="546" y="229" stroke="none">Dash</text></g>
+<g><rect x="596" y="209" width="58" height="30" rx="8" fill="#FFFFFF"/><text x="608" y="229" stroke="none">Plotly</text></g>
+<g><rect x="662" y="209" width="82" height="30" rx="8" fill="#FFFFFF"/><text x="674" y="229" stroke="none">REST APIs</text></g>
+<g><rect x="212" y="247" width="126" height="30" rx="8" fill="#FFFFFF"/><text x="224" y="267" stroke="none">Telegram Bot API</text></g>
+<g><rect x="212" y="291" width="60" height="30" rx="8" fill="#FFFFFF"/><text x="224" y="311" stroke="none">Scapy</text></g>
+<g><rect x="280" y="291" width="62" height="30" rx="8" fill="#FFFFFF"/><text x="292" y="311" stroke="none">Npcap</text></g>
+<g><rect x="350" y="291" width="134" height="30" rx="8" fill="#FFFFFF"/><text x="362" y="311" stroke="none">Anomaly Detection</text></g>
+<g><rect x="492" y="291" width="116" height="30" rx="8" fill="#FFFFFF"/><text x="504" y="311" stroke="none">Welford Z-score</text></g>
+<g><rect x="616" y="291" width="138" height="30" rx="8" fill="#FFFFFF"/><text x="628" y="311" stroke="none">Incident Correlation</text></g>
+<g><rect x="212" y="335" width="62" height="30" rx="8" fill="#FFFFFF"/><text x="224" y="355" stroke="none">SQLite</text></g>
+<g><rect x="282" y="335" width="86" height="30" rx="8" fill="#FFFFFF"/><text x="294" y="355" stroke="none">TiDB Cloud</text></g>
+<g><rect x="376" y="335" width="66" height="30" rx="8" fill="#FFFFFF"/><text x="388" y="355" stroke="none">MySQL</text></g>
+<g><rect x="450" y="335" width="90" height="30" rx="8" fill="#FFFFFF"/><text x="462" y="355" stroke="none">PostgreSQL</text></g>
+<g><rect x="548" y="335" width="82" height="30" rx="8" fill="#FFFFFF"/><text x="560" y="355" stroke="none">MongoDB</text></g>
+<g><rect x="638" y="335" width="66" height="30" rx="8" fill="#FFFFFF"/><text x="650" y="355" stroke="none">Render</text></g>
+<g><rect x="712" y="335" width="60" height="30" rx="8" fill="#FFFFFF"/><text x="724" y="355" stroke="none">Vercel</text></g>
+<g><rect x="212" y="373" width="262" height="30" rx="8" fill="#FFFFFF"/><text x="224" y="393" stroke="none">AWS (EC2, ECS, EKS, S3, Serverless)</text></g>
+<g><rect x="482" y="373" width="46" height="30" rx="8" fill="#FFFFFF"/><text x="494" y="393" stroke="none">Git</text></g>
+<g><rect x="536" y="373" width="64" height="30" rx="8" fill="#FFFFFF"/><text x="548" y="393" stroke="none">GitHub</text></g>
 </g>
-<g font-family="monospace" font-size="13" fill="#77736B"><text x="700" y="347"> /\_/&#92;</text><text x="700" y="363">( -.- )</text><text x="700" y="379">(&quot;)_(&quot;)</text></g>
+<g font-family="monospace" font-size="13" fill="#77736B"><text x="700" y="385"> /\_/&#92;</text><text x="700" y="401">( -.- )</text><text x="700" y="417">(&quot;)_(&quot;)</text></g>
 </svg>

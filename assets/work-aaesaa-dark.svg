@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="154" viewBox="0 0 840 154" role="img" aria-labelledby="t">
+<title id="t">04 AAESAA Smart Pole Grid Guard. Real-time power monitoring dashboard covering 12 smart streetlight and 11 kW EV-charger poles across 4 Addis Ababa corridors (3s refresh). Hybrid hard-limit + adaptive Welford Z-score anomaly detector (F1 = 1.0000 benchmark). Technologies: Python, Dash, SQLite, Anomaly Detection, Energy / Smart Grid.</title>
+<text x="4" y="76" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" fill="none" stroke="#C0CAF5" stroke-width="1.3">04</text>
+<text x="104" y="48" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#C0CAF5">AAESAA Smart Pole Grid Guard</text>
+<text x="104" y="76" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#A9B1D6">Real-time monitoring across 12 smart poles &amp; 4 Addis Ababa corridors (3s refresh).</text>
+<text x="104" y="98" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#A9B1D6">Hybrid Welford Z-score anomaly detector (F1 = 1.0000 on benchmark) with SQLite logging.</text>
+<text x="104" y="130" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="600" letter-spacing="0.8" fill="#949EC8">Python  ·  Dash  ·  SQLite  ·  Anomaly Detection  ·  Energy / Smart Grid</text>
+<text x="832" y="48" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#C0CAF5">↗</text>
+<line x1="4" y1="152.5" x2="836" y2="152.5" stroke="#949EC8" stroke-width="1"/>
+</svg>
