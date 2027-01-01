@@ -443,7 +443,7 @@ def osta(theme):
         "Digitized application and approval workflow built at Oromia Science and Technology Authority",
         ["Digitized application and approval workflow built at Oromia Science and",
          "Technology Authority."],
-        ["React.js", "Next.js", "Node.js", "Express", "MongoDB"],
+        ["React.js", "Next.js", "Tailwind CSS", "Node.js", "Express", "MongoDB"],
     )
 
 
@@ -475,9 +475,9 @@ def quizbot(theme):
 STACK = [
     ("Languages", ["PHP", "JavaScript", "Python", "Java", "C++"]),
     ("Frameworks", ["Laravel", "React.js", "Next.js", "Vue.js", "React Native", "FastAPI", "Node.js", "Express",
-                    "Tailwind CSS"]),
-    ("Databases", ["MySQL", "PostgreSQL", "MongoDB", "SQLite"]),
-    ("Cloud & DevOps", ["AWS (EC2, ECS, EKS, S3, Serverless)", "Git"]),
+                    "Tailwind CSS", "Vite", "Telegram Bot API"]),
+    ("Databases", ["MySQL", "PostgreSQL", "MongoDB", "SQLite", "TiDB Cloud"]),
+    ("Cloud & DevOps", ["AWS (EC2, ECS, EKS, S3, Serverless)", "Render", "Git"]),
 ]
 
 # Felix Lee's sleeping cat, a classic of the form.
